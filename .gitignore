@@ -1,5 +1,30 @@
-.pio
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ESP-IDF
+sdkconfig
+sdkconfig.*
+!sdkconfig.defaults
+managed_components/
+
+# VS Code
 .vscode/.browse.c_cpp.db*
+.vscode/.browse.vc.db
+.vscode/.bridge.vc.db
 .vscode/c_cpp_properties.json
 .vscode/launch.json
-.vscode/ipch
+.vscode/ipch/
+.vscode/extension.json
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Temp files
+*.swp
+*.bak
+*~
