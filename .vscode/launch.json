@@ -12,9 +12,9 @@
             "type": "platformio-debug",
             "request": "launch",
             "name": "PIO Debug",
-            "executable": "/Users/sashkoiv/PlatformIO/Projects/Lesson-6.8_RTOS_miniproject_datalogger/.pio/build/esp32-s3-devkitc-1-n16r8v/firmware.elf",
+            "executable": "/home/kali/Documents/PlatformIO/Projects/esp32-mpu/.pio/build/esp32-s3-devkitc-1-n16r8v/firmware.elf",
             "projectEnvName": "esp32-s3-devkitc-1-n16r8v",
-            "toolchainBinDir": "/Users/sashkoiv/.platformio/packages/toolchain-xtensa-esp-elf/bin",
+            "toolchainBinDir": "/home/kali/.platformio/packages/toolchain-xtensa-esp-elf/bin",
             "internalConsoleOptions": "openOnSessionStart",
             "preLaunchTask": {
                 "type": "PlatformIO",
@@ -25,18 +25,18 @@
             "type": "platformio-debug",
             "request": "launch",
             "name": "PIO Debug (skip Pre-Debug)",
-            "executable": "/Users/sashkoiv/PlatformIO/Projects/Lesson-6.8_RTOS_miniproject_datalogger/.pio/build/esp32-s3-devkitc-1-n16r8v/firmware.elf",
+            "executable": "/home/kali/Documents/PlatformIO/Projects/esp32-mpu/.pio/build/esp32-s3-devkitc-1-n16r8v/firmware.elf",
             "projectEnvName": "esp32-s3-devkitc-1-n16r8v",
-            "toolchainBinDir": "/Users/sashkoiv/.platformio/packages/toolchain-xtensa-esp-elf/bin",
+            "toolchainBinDir": "/home/kali/.platformio/packages/toolchain-xtensa-esp-elf/bin",
             "internalConsoleOptions": "openOnSessionStart"
         },
         {
             "type": "platformio-debug",
             "request": "launch",
             "name": "PIO Debug (without uploading)",
-            "executable": "/Users/sashkoiv/PlatformIO/Projects/Lesson-6.8_RTOS_miniproject_datalogger/.pio/build/esp32-s3-devkitc-1-n16r8v/firmware.elf",
+            "executable": "/home/kali/Documents/PlatformIO/Projects/esp32-mpu/.pio/build/esp32-s3-devkitc-1-n16r8v/firmware.elf",
             "projectEnvName": "esp32-s3-devkitc-1-n16r8v",
-            "toolchainBinDir": "/Users/sashkoiv/.platformio/packages/toolchain-xtensa-esp-elf/bin",
+            "toolchainBinDir": "/home/kali/.platformio/packages/toolchain-xtensa-esp-elf/bin",
             "internalConsoleOptions": "openOnSessionStart",
             "loadMode": "manual"
         }
